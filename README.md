@@ -1,0 +1,29 @@
+<p align="center">
+  <a href="https://github.com/leotyndale/chat-memory-vscode/actions"><img src="https://img.shields.io/github/actions/workflow/status/leotyndale/chat-memory-vscode/release.yml?style=flat-square" alt="Release"></a>
+  <img src="https://img.shields.io/badge/VS_Code_%7C_Cursor-1.85%2B-38BDF8?style=flat-square" alt="VS Code and Cursor">
+  <img src="https://img.shields.io/badge/license-MIT-10B981?style=flat-square" alt="MIT License">
+  <a href="README_CN.md"><img src="https://img.shields.io/badge/docs-中文文档-6366F1?style=flat-square" alt="中文文档"></a>
+</p>
+
+# Chat Memory (VS Code & Cursor Extension)
+
+**Search and sync your Cursor, Antigravity, Codex, and ChatGPT history directly inside VS Code or Cursor.**
+
+Powered by [`leotyndale/chat-memory-mcp`](https://github.com/leotyndale/chat-memory-mcp) (Rust + SQLite FTS5 + `jieba-rs` Chinese/English tokenization).
+
+---
+
+## Commands
+
+Open the Command Palette (`Cmd/Ctrl+Shift+P`):
+- **`Chat Memory: Search AI History`** — Full-text BM25 search across all local AI chats (Chinese & English).
+- **`Chat Memory: Sync Local AI Chats`** — Incrementally re-indexes local Cursor, Antigravity, and Codex transcripts.
+- **`Chat Memory: Copy MCP Config JSON`** — Copies the ready-to-paste `mcp.json` snippet for Cursor / Antigravity / Claude.
+
+## Prerequisite
+
+Install the `chat-memory-mcp` CLI binary from [Releases](https://github.com/leotyndale/chat-memory-mcp/releases) and ensure it is on your `PATH` (or configure `chatMemory.binaryPath` in Settings).
+
+## License
+
+MIT © [leotyndale](https://github.com/leotyndale)

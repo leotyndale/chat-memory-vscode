@@ -1,0 +1,64 @@
+{
+  "name": "chat-memory-mcp",
+  "displayName": "Chat Memory (MCP + FTS5)",
+  "description": "Search and sync your local Cursor, Antigravity, Codex, and ChatGPT history via SQLite FTS5 & MCP directly inside VS Code and Cursor.",
+  "version": "0.1.0",
+  "publisher": "leotyndale",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/leotyndale/chat-memory-vscode"
+  },
+  "homepage": "https://github.com/leotyndale/chat-memory-mcp",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "AI",
+    "Other"
+  ],
+  "keywords": [
+    "mcp",
+    "cursor",
+    "chatgpt",
+    "ai-memory",
+    "sqlite",
+    "fts5",
+    "antigravity"
+  ],
+  "activationEvents": [
+    "onCommand:chatMemory.search",
+    "onCommand:chatMemory.sync",
+    "onCommand:chatMemory.copyMcpConfig"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "chatMemory.search",
+        "title": "Chat Memory: Search AI History"
+      },
+      {
+        "command": "chatMemory.sync",
+        "title": "Chat Memory: Sync Local AI Chats"
+      },
+      {
+        "command": "chatMemory.copyMcpConfig",
+        "title": "Chat Memory: Copy MCP Config JSON"
+      }
+    ],
+    "configuration": {
+      "title": "Chat Memory",
+      "properties": {
+        "chatMemory.binaryPath": {
+          "type": "string",
+          "default": "chat-memory-mcp",
+          "description": "Path to the chat-memory-mcp CLI binary."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "lint": "node --check extension.js"
+  }
+}
