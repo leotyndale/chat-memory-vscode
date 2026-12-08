@@ -24,6 +24,11 @@ Open the Command Palette (`Cmd/Ctrl+Shift+P`):
 
 Install the `chat-memory-mcp` CLI binary from [Releases](https://github.com/leotyndale/chat-memory-mcp/releases) and ensure it is on your `PATH` (or configure `chatMemory.binaryPath` in Settings).
 
+## Ecosystem & Developer Tools
+
+- [`leotyndale/chat-memory-mcp`](https://github.com/leotyndale/chat-memory-mcp) — Core Rust FTS5 + MCP server
+- [Imuxuan DevTools (`tools.imuxuan.com`)](https://tools.imuxuan.com/) — Zero-upload [LLM VRAM Calculator](https://tools.imuxuan.com/vram-calculator/) & [AI Token Cost Calculator](https://tools.imuxuan.com/ai-token-calculator/)
+
 ## License
 
 MIT © [leotyndale](https://github.com/leotyndale)

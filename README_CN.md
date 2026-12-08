@@ -19,6 +19,11 @@
 - **`Chat Memory: Sync Local AI Chats`** — 增量同步本地各 AI 工具最新记录。
 - **`Chat Memory: Copy MCP Config JSON`** — 一键复制 `mcp.json` 配置片段。
 
+## 相关生态与在线工具
+
+- [`leotyndale/chat-memory-mcp`](https://github.com/leotyndale/chat-memory-mcp) — 底层 Rust FTS5 + MCP 内核
+- [Imuxuan DevTools（tools.imuxuan.com）](https://tools.imuxuan.com/) — 零上传 [大模型显存计算器](https://tools.imuxuan.com/vram-calculator/) 与 [AI Token 成本计算器](https://tools.imuxuan.com/ai-token-calculator/)
+
 ## 开源协议
 
 MIT © [leotyndale](https://github.com/leotyndale)
