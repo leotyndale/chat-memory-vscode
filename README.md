@@ -11,6 +11,10 @@
 
 Powered by [`leotyndale/chat-memory-mcp`](https://github.com/leotyndale/chat-memory-mcp) (Rust + SQLite FTS5 + `jieba-rs` Chinese/English tokenization).
 
+> **MIT Open-Source Core vs. Production & Enterprise Sanitization Kit**
+> - **MIT Open-Source Core (This Extension)**: Local search, incremental sync, and `mcp.json` snippet generator—free forever.
+> - **Production & Enterprise Sanitization Kit**: For teams requiring automated cross-IDE hot SQLite backups, 40+ deterministic secret/PII redaction rules before sharing logs, and a SAFE-MCP compliance audit checklist, see the [Local-First AI Coding Privacy & Sanitization Kit](https://tools.imuxuan.com/chat-memory/?utm_source=github&utm_medium=readme&utm_campaign=chat-memory-vscode).
+
 ---
 
 ## Commands
